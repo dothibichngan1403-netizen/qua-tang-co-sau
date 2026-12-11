@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Món Quà Kính Yêu Gửi Tặng Cô Sáu | Ngân Đỗ</title>
+  <meta name="description" content="Món quà gửi tặng cô Sáu - Chúc cô Sáu luôn tươi khoẻ và bình an _ Ngân Đỗ _ 0902.65.2225" />
+
+  <!-- Google Fonts hỗ trợ đầy đủ dấu tiếng Việt -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- Nhạc nền chủ đạo: Tay Trái Chỉ Trăng -->
+  <audio id="bgMusic" loop preload="auto">
+    <source src="assets/audio/tay-trai-chi-trang.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- THIỆP MỞ ĐẦU (WELCOME OVERLAY) -->
+  <div id="welcomeOverlay" class="welcome-overlay" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
+    <div class="welcome-card">
+      <p class="welcome-eyebrow">Món Quà Kính Yêu &amp; Tri Ân</p>
+      <h1 id="welcomeTitle" class="welcome-title">Kính Tặng Cô Sáu</h1>
+      <p class="welcome-subtitle">
+        Sáu trang lộc thanh nhã gói ghém tấm lòng kính trọng từ Ngân Đỗ, hòa cùng giai điệu êm dịu <em>“Tay Trái Chỉ Trăng”</em> kính chúc cô luôn tươi khoẻ và bình an.
+      </p>
+      <button id="openGiftBtn" class="btn-open-gift" type="button">
+        <span>Chạm Để Mở Món Quà</span>
+        <span aria-hidden="true">✦</span>
+      </button>
+      <p class="welcome-note">Giai điệu “Tay Trái Chỉ Trăng” sẽ tự động ngân vang khi cô mở thiệp</p>
+    </div>
+  </div>
+
+  <!-- THANH ĐIỀU KHIỂN TRÊN CÙNG & TRỢ NĂNG -->
+  <header class="top-bar">
+    <div class="top-bar-inner">
+      <div class="brand-mark">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Quà Tặng Cô Sáu</span>
+      </div>
+      <div class="top-controls">
+        <button id="fontDecBtn" class="ctrl-btn" type="button" aria-label="Thu nhỏ cỡ chữ">A-</button>
+        <button id="fontIncBtn" class="ctrl-btn" type="button" aria-label="Phóng to cỡ chữ">A+</button>
+        <button id="musicToggleBtn" class="ctrl-btn" type="button" aria-label="Bật hoặc tắt nhạc nền">
+          <span class="music-pulse" aria-hidden="true"></span>
+          <span id="musicLabel">Bật nhạc nền</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- SÂN KHẤU CHÍNH: 6 TRANG LỘC -->
+  <main class="stage-wrapper">
+    <div class="pages-viewport">
+
+      <!-- TRANG 1: CHÀO ĐÓN & CHÂN DUNG KÍNH QUÝ (CÂN BẰNG ĐỐI XỨNG) -->
+      <section class="loc-page is-active" data-page="1" aria-label="Trang 1: Chào Đón & Chân Dung Kính Quý">
+        <article class="editorial-card hero-symmetrical">
+          <div class="hero-cover-banner">
+            <img src="assets/images/cover.jpg" alt="Không gian sen trắng dưới ánh trăng thanh tịnh" />
+          </div>
+          <div class="hero-avatar-wrap">
+            <img src="assets/images/moment-01.jpg" alt="Chân dung hiền hậu của Cô Sáu - Đỗ Thanh Hồng" />
+          </div>
+          <span class="category-label">Trang Lộc Thứ Nhất · Chân Dung Kính Quý</span>
+          <h1 class="display-h1">Cô Sáu — Đỗ Thanh Hồng</h1>
+          <div class="hero-meta-pills">
+            <span class="meta-pill">Pháp danh / Biệt danh: Diệu Hòa</span>
+            <span class="meta-pill">Thành phố Hồ Chí Minh</span>
+            <span class="meta-pill">Lối sống Dưỡng Sinh &amp; An Nhiên</span>
+          </div>
+          <div class="golden-divider"></div>
+          <p class="body-copy" style="max-width: 720px; margin: 0 auto 18px;">
+            Giữa nhịp sống hối hả nơi phố thị, hình ảnh <strong>Cô Sáu (Đỗ Thanh Hồng — Diệu Hòa)</strong> luôn mang đến cảm giác hiền hòa, điềm đạm và ấm áp tình gia đình. Món quà nhỏ này xin được kính gửi đến cô với trọn vẹn lòng biết ơn và sự kính trọng.
+          </p>
+          <blockquote class="pull-quote" style="max-width: 700px; margin: 22px auto 0; text-align: left;">
+            “Tâm an thì vạn sự an — giữ thân khỏe mạnh, lòng nhẹ nhàng thanh thản chính là phước lành quý giá nhất mỗi ngày.”
+          </blockquote>
+        </article>
+      </section>
+
+      <!-- TRANG 2: DẤU ẤN & HÀNH TRÌNH CUỘC SỐNG (BẤT ĐỐI XỨNG 7:5) -->
+      <section class="loc-page" data-page="2" aria-label="Trang 2: Dấu Ấn & Hành Trình Cuộc Sống">
+        <div class="editorial-grid">
+          <div class="col-golden-main">
+            <article class="editorial-card">
+              <span class="category-label">Trang Lộc Thứ Hai · Dấu Ấn Nhân Hậu</span>
+              <h2 class="page-h2">Nét Hiền Hòa Mang Tên Diệu Hòa</h2>
+              <p class="body-copy">
+                Gắn bó với mảnh đất Thành phố Hồ Chí Minh nghĩa tình, Cô Sáu luôn là chỗ dựa tinh thần dịu dàng, mẫu mực cho con cháu và người thân trong gia đình. Tên gọi <strong>Diệu Hòa</strong> như chính tính cách của cô — nhẹ nhàng, bao dung và luôn lan tỏa sự bình yên đến mọi người xung quanh.
+              </p>
+              <blockquote class="pull-quote">
+                “Sự nhân hậu và điềm tĩnh của người đi trước chính là ngọn đèn ấm soi sáng cho cả gia đình qua bao năm tháng.”
+              </blockquote>
+              <p class="body-copy">
+                Mỗi nụ cười hiền, mỗi lời hỏi thăm ân cần của cô đều là ký ức đẹp đẽ mà con cháu luôn trân quý và ghi nhớ.
+              </p>
+            </article>
+          </div>
+          <div class="col-golden-side">
+            <figure class="golden-frame">
+              <div class="golden-frame-inner">
+                <img src="assets/images/avatar.jpg" alt="Đóa hoa hồng đỏ thắm trên trang cá nhân Cô Sáu" />
+              </div>
+              <figcaption class="frame-caption">Sắc hồng thắm tươi như tấm lòng ấm áp của Cô Sáu</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRANG 3: ĐAM MÊ & NIỀM VUI THƯỜNG NHẬT (BẤT ĐỐI XỨNG ĐẢO CHIỀU) -->
+      <section class="loc-page" data-page="3" aria-label="Trang 3: Đam Mê & Niềm Vui Thường Nhật">
+        <div class="editorial-grid order-swap">
+          <div class="col-golden-main">
+            <article class="editorial-card">
+              <span class="category-label">Trang Lộc Thứ Ba · Dưỡng Sinh &amp; Thiên Nhiên</span>
+              <h2 class="page-h2">Chăm Sóc Thân Tâm &amp; Yêu Thiên Nhiên</h2>
+              <p class="body-copy">
+                Trên trang cá nhân của mình, Cô Sáu thường xuyên lưu giữ và chia sẻ những bài tập dưỡng sinh nhẹ nhàng như <em>tập nhón chân mỗi ngày, yoga 10 phút thư giãn gân cốt</em> cùng những kiến thức chăm sóc sức khỏe tự nhiên, lành mạnh.
+              </p>
+              <blockquote class="pull-quote">
+                “Mỗi ngày dành ít phút lắng nghe cơ thể, hít thở bầu không khí trong lành và ngắm nhìn hoa lá xanh tươi để tâm trí luôn an lạc.”
+              </blockquote>
+              <p class="body-copy">
+                Cô cũng dành tình cảm đặc biệt cho thiên nhiên thuần khiết — từ đóa hồng đỏ thắm đến nhành hoa anh đào, bầu trời mây trắng và thảm cỏ xanh mướt bình yên.
+              </p>
+            </article>
+          </div>
+          <div class="col-golden-side">
+            <figure class="golden-frame">
+              <div class="golden-frame-inner landscape">
+                <img src="assets/images/moment-02.jpg" alt="Ấm trà sen thanh nhã bên khung cửa nắng" />
+              </div>
+              <figcaption class="frame-caption">Chén trà thanh tịnh mỗi sớm mai an nhiên</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRANG 4: PHÒNG TRƯNG BÀY KHOẢNH KHẮC ĐÁNG NHỚ -->
+      <section class="loc-page" data-page="4" aria-label="Trang 4: Những Khoảnh Khắc Đáng Nhớ">
+        <article class="editorial-card">
+          <div style="text-align: center; max-width: 720px; margin: 0 auto 12px;">
+            <span class="category-label">Trang Lộc Thứ Tư · Lưu Giữ Kỷ Niệm</span>
+            <h2 class="page-h2">Những Khoảnh Khắc Đáng Nhớ</h2>
+            <p class="body-copy">
+              Cô chạm vào từng bức ảnh để xem kích thước lớn và rõ nét hơn nhé.
+            </p>
+          </div>
+
+          <div class="gallery-grid">
+            <div class="gallery-item" role="button" tabindex="0">
+              <div class="gallery-thumb">
+                <img src="assets/images/moment-01.jpg" alt="Chân dung hiền hậu của Cô Sáu" />
+              </div>
+              <p class="gallery-cap">Nụ cười hiền hậu của Cô Sáu</p>
+            </div>
+
+            <div class="gallery-item" role="button" tabindex="0">
+              <div class="gallery-thumb">
+                <img src="assets/images/avatar.jpg" alt="Hoa hồng đỏ rực rỡ" />
+              </div>
+              <p class="gallery-cap">Đóa hồng thắm tươi rạng rỡ</p>
+            </div>
+
+            <div class="gallery-item" role="button" tabindex="0">
+              <div class="gallery-thumb">
+                <img src="assets/images/moment-05.jpg" alt="Nhành hoa anh đào và mây trắng trời xanh" />
+              </div>
+              <p class="gallery-cap">Sắc hoa anh đào dưới nắng mai</p>
+            </div>
+
+            <div class="gallery-item" role="button" tabindex="0">
+              <div class="gallery-thumb">
+                <img src="assets/images/moment-04.jpg" alt="Cây xanh và bầu trời khoáng đạt" />
+              </div>
+              <p class="gallery-cap">Thảm cỏ xanh và bầu trời an lành</p>
+            </div>
+
+            <div class="gallery-item" role="button" tabindex="0">
+              <div class="gallery-thumb">
+                <img src="assets/images/moment-06.jpg" alt="Ánh nắng sớm trên đồng cỏ xanh" />
+              </div>
+              <p class="gallery-cap">Ban mai trong lành, thanh thản</p>
+            </div>
+
+            <div class="gallery-item" role="button" tabindex="0">
+              <div class="gallery-thumb">
+                <img src="assets/images/cover.jpg" alt="Hồ sen trắng dưới ánh trăng" />
+              </div>
+              <p class="gallery-cap">Sen trắng dịu dàng dưới ánh trăng</p>
+            </div>
+
+            <div class="gallery-item" role="button" tabindex="0">
+              <div class="gallery-thumb">
+                <img src="assets/images/moment-02.jpg" alt="Trà ngọc bích và hoa sen trắng" />
+              </div>
+              <p class="gallery-cap">Hương trà thanh nhã, tĩnh tâm</p>
+            </div>
+
+            <div class="gallery-item" role="button" tabindex="0">
+              <div class="gallery-thumb">
+                <img src="assets/images/moment-03.jpg" alt="Khoảng sân mái ngói và rặng tre bình yên" />
+              </div>
+              <p class="gallery-cap">Nếp nhà an yên bên rặng tre xanh</p>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- TRANG 5: LỜI CHÚC TRI ÂN KÍNH GỬI CÔ SÁU (BẤT ĐỐI XỨNG) -->
+      <section class="loc-page" data-page="5" aria-label="Trang 5: Lời Chúc Tri Ân Kính Gửi Cô Sáu">
+        <div class="editorial-grid">
+          <div class="col-golden-main">
+            <article class="editorial-card">
+              <span class="category-label">Trang Lộc Thứ Năm · Lời Chúc Kính Yêu</span>
+              <h2 class="page-h2">Kính Chúc Cô Sáu An Khang &amp; Bình An</h2>
+              <p class="body-copy">
+                Con <strong>Ngân Đỗ</strong> xin kính gửi đến <strong>Cô Sáu</strong> những lời chúc tốt đẹp nhất, mong cô luôn giữ gìn sức khỏe dồi dào, tinh thần thư thái và ngập tràn niềm vui bên gia đình:
+              </p>
+              <div class="poem-box">
+                Ánh trăng dịu mát hiên nhà,<br />
+                Kính chúc Cô Sáu chan hòa bình an.<br />
+                Thân tâm khỏe mạnh, nhẹ nhàng,<br />
+                Nụ cười tươi thắm, ngập tràn niềm vui.<br />
+                Bốn mùa hoa nở ngát hương,<br />
+                Gia đình sum họp, yêu thương vẹn tròn.
+              </div>
+              <p class="body-copy">
+                Mong mỗi ngày của cô đều trôi qua thật êm đềm, khỏe khoắn và hạnh phúc bên con cháu thân yêu.
+              </p>
+            </article>
+          </div>
+          <div class="col-golden-side">
+            <figure class="golden-frame">
+              <div class="golden-frame-inner">
+                <img src="assets/images/moment-05.jpg" alt="Hoa anh đào và bầu trời trong xanh" />
+              </div>
+              <figcaption class="frame-caption">Kính chúc Cô Sáu luôn tươi khoẻ, an nhiên</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRANG 6: KẾT NỐI FACEBOOK & LỜI HẸN SUM VẦY (CÂN BẰNG ĐỐI XỨNG) -->
+      <section class="loc-page" data-page="6" aria-label="Trang 6: Kết Nối Facebook & Lời Hẹn Sum Vầy">
+        <article class="editorial-card">
+          <div class="connect-box">
+            <span class="category-label">Trang Lộc Thứ Sáu · Kết Nối &amp; Sum Vầy</span>
+            <h2 class="page-h2">Hẹn Ngày Sum Vầy Ấm Áp</h2>
+            <p class="body-copy">
+              Dù bận rộn nhịp sống thường nhật, con cháu luôn hướng về cô với tấm lòng kính quý. Cô có thể bấm nút bên dưới để mở lại trang Facebook chính chủ hoặc nhắn tin qua Zalo bất cứ lúc nào ạ.
+            </p>
+
+            <div class="cta-group">
+              <a class="btn-primary-gold" href="https://www.facebook.com/othanhhong.646217" target="_blank" rel="noopener noreferrer">
+                <span>Kết nối Facebook Chính Chủ</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <a class="btn-outline-gold" href="https://zalo.me/0902652225" target="_blank" rel="noopener noreferrer">
+                <span>Nhắn Zalo Ngân Đỗ</span>
+              </a>
+              <button class="btn-outline-gold" type="button" data-copy-phone>
+                <span>Sao chép SĐT: 0902.65.2225</span>
+              </button>
+            </div>
+
+            <div class="golden-divider"></div>
+            <p class="pull-quote" style="text-align: center; border-left: none; border-top: 2px solid var(--gold-champagne); border-bottom: 2px solid var(--gold-champagne); padding: 18px 16px;">
+              Món quà gửi tặng cô Sáu - Chúc cô Sáu luôn tươi khoẻ và bình an _ Ngân Đỗ _ 0902.65.2225
+            </p>
+          </div>
+        </article>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- THANH ĐIỀU HƯỚNG 6 TRANG LỘC -->
+  <nav class="page-nav-bar" aria-label="Điều hướng 6 Trang Lộc">
+    <button id="prevPageBtn" class="nav-arrow-btn" type="button">
+      <span aria-hidden="true">←</span>
+      <span>Trang trước</span>
+    </button>
+
+    <div class="loc-dots">
+      <button class="loc-dot-btn is-active" type="button" data-target="1">Trang 1</button>
+      <button class="loc-dot-btn" type="button" data-target="2">Trang 2</button>
+      <button class="loc-dot-btn" type="button" data-target="3">Trang 3</button>
+      <button class="loc-dot-btn" type="button" data-target="4">Trang 4</button>
+      <button class="loc-dot-btn" type="button" data-target="5">Trang 5</button>
+      <button class="loc-dot-btn" type="button" data-target="6">Trang 6</button>
+    </div>
+
+    <button id="nextPageBtn" class="nav-arrow-btn" type="button">
+      <span>Trang sau</span>
+      <span aria-hidden="true">→</span>
+    </button>
+  </nav>
+
+  <!-- CHÂN TRANG WEB (FOOTER) -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-message">Món quà gửi tặng cô Sáu - Chúc cô Sáu luôn tươi khoẻ và bình an _ Ngân Đỗ _ 0902.65.2225</p>
+      <div class="footer-actions">
+        <a class="footer-action-btn" href="https://zalo.me/0902652225" target="_blank" rel="noopener noreferrer">
+          <span>Mở Zalo Ngân Đỗ</span>
+        </a>
+        <button class="footer-action-btn" type="button" data-copy-phone>
+          <span>Sao chép 0902.65.2225</span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX XEM ẢNH LỚN (TRANG 4) -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh lớn">
+    <div class="lightbox-content">
+      <button id="lightboxClose" class="lightbox-close" type="button" aria-label="Đóng ảnh">×</button>
+      <img id="lightboxImg" src="" alt="" />
+      <p id="lightboxCaption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- TOAST THÔNG BÁO SAO CHÉP -->
+  <div id="copyToast" class="copy-toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
